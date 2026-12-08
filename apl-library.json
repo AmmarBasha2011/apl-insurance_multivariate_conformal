@@ -1,0 +1,20 @@
+{
+  "name": "insurance_multivariate_conformal",
+  "package": "insurance-multivariate-conformal",
+  "version": "1.0.0",
+  "title": "مكتبة insurance_multivariate_conformal — مكتبة insurance_multivariate_conformal للغة APL للغة APL",
+  "description": "مكتبة insurance_multivariate_conformal للغة APL. كلمات عربية للغة APL تلف حزمة insurance_multivariate_conformal.",
+  "entry": "insurance_multivariate_conformal_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "insurance-multivariate-conformal"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "insurance_multivariate_conformal"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-insurance_multivariate_conformal"
+}
